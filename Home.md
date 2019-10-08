@@ -9,6 +9,7 @@ The Cerberus2020 bot is a component and controller based robot. Components repre
 ## Getting Started
 
 Links and references for people who are new to the code structure, Github, or programming in general.
+TODO: Add links and pages
 
 ### Code Structure
 
